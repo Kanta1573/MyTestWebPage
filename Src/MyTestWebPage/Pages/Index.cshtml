@@ -1,0 +1,15 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="welcome-title">Welcom Takezo Page</h1>
+
+    <section class="qr-section" aria-labelledby="qr-heading">
+        <h2 id="qr-heading" class="h5">QR コード</h2>
+        <img src="@Model.QrCodeDataUri" class="qr-code img-fluid" alt="@IndexModel.QrTargetUrl へのリンク QR コード" />
+        <p class="qr-url"><a href="@IndexModel.QrTargetUrl">@IndexModel.QrTargetUrl</a></p>
+    </section>
+</div>
